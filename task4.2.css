@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2C3E50;
+}
+
+.todo-input {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.todo-input input {
+    flex: 1;
+    padding: 10px;
+    font-size: 1em;
+    border: 2px solid #B44B3F;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.todo-input button {
+    padding: 10px 20px;
+    background-color: #B44B3F;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.todo-input button:hover {
+    background-color: #4CAF50;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 12px 10px;
+    margin-bottom: 8px;
+    background-color: #ECECEC;
+    border-left: 5px solid #4CAF50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    color: #2C3E50;
+    transition: all 0.2s;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li button {
+    background-color: transparent;
+    border: none;
+    color: #B44B3F;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+li button:hover {
+    color: #E74C3C;
+}
